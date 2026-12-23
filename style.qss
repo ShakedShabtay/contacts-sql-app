@@ -1,0 +1,48 @@
+QWidget {
+    background-color: whitesmoke;
+    font-size: 14px;
+    color: black;
+}
+
+QLabel#title {
+    font-size: 20px;
+    font-weight: bold;
+    color: darkblue;
+    margin-bottom: 6px;
+}
+
+QLabel#status_label {
+    font-size: 13px;
+    font-weight: bold;
+    color: darkblue;
+    padding-top: 6px;
+}
+
+QLineEdit {
+    background-color: white;
+    color: black;
+    border: 1px solid gray;
+    border-radius: 4px;
+    padding: 5px;
+    min-height: 22px;
+}
+
+QPushButton {
+    background-color: royalblue;
+    color: white;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: dodgerblue;
+}
+
+QPushButton:pressed {
+    background-color: navy;
+}
+
+QPushButton#about_btn, QPushButton#clear_btn {
+    background-color: slategray;
+}
