@@ -7,7 +7,9 @@ authors = [
     { name = "Shaked Shabtay", email = "Shaked.Shabtay@s.afeka.ac.il" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pyside6>=6.12.1",
+]
 
 [project.scripts]
 contacts-sql-app = "contacts_sql_app:main"
